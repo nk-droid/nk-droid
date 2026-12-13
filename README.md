@@ -1,12 +1,12 @@
- <div align="center">
+<div align="center">
 
 # Hi! I'm Nidhish Kumar 👋
 
 ### AI Systems Engineer | Generative AI, Agentic AI, LLM Engineering & AI Infrastructure
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nidhishkumar-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/nidhishkumar/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-nidhishk-181717?style=flat&logo=googlechrome)](https://nidhishk.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-nk--droid-181717?style=flat&logo=github)](https://github.com/nk-droid)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nidhishkumar-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/nidhishkumar/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nidhishkr.work@gmail.com)
 
 </div>
 
