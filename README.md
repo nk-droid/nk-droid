@@ -1,62 +1,67 @@
-<div align="center">
+ <div align="center">
 
-# Nidhish Kumar
+# Hi! I'm Nidhish Kumar 👋
 
-### AI Systems Engineer
+### AI Systems Engineer | Generative AI, Agentic AI, LLM Engineering & AI Infrastructure
 
-Building production LLM workflows, RAG evaluation systems, agentic automation, and backend AI infrastructure.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-nidhishk.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://nidhishk.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nidhish%20Kumar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nidhishkumar/)
-[![Hashnode](https://img.shields.io/badge/Hashnode-Blogs-2962FF?style=flat&logo=hashnode&logoColor=white)](https://hashnode.com/@nidhishk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nidhishkumar-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/nidhishkumar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nidhishk-181717?style=flat&logo=googlechrome)](https://nidhishk.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-nk--droid-181717?style=flat&logo=github)](https://github.com/nk-droid)
 
 </div>
 
 ---
 
-## What I build
+### 👨‍💻 About Me
 
-I build AI systems that move beyond prototypes and survive real users.
+I'm an **AI Systems Engineer at 2Sigma School**, where I work on building intelligent educational applications and AI-powered solutions. My work spans the full lifecycle of AI engineering, from designing LLM-powered workflows and retrieval systems to developing scalable backend infrastructure and intelligent automation.
 
-Currently working as **SDE – AI/ML at 2Sigma School**, where I build and integrate LLM-powered pipelines for grading, content generation, adaptive learning, evaluation, and backend automation.
+I've worked across **Generative AI, Agentic AI, RAG, automated grading, assignment generation, adaptive learning, and AI-powered code generation**, focusing on building reliable and production-oriented systems.
 
-Recent work:
+I also contribute to academic activities at **IIT Madras** as an Academic Consultant.
 
-- Built and integrated **11 production AI pipelines** for an adaptive learning platform
-- Designed an automated grading pipeline that reduced manual grading effort by **~70%**
-- Built self-healing generation pipelines that reduced malformed-output failures by **~94%**
-- Built systems across **LLM workflows, RAG, evaluation, backend automation, and observability**
-
----
-
-## Core stack
-
-**AI / LLM:** LangChain, LangGraph, RAGAS, Transformers, OpenAI SDK, Google GenAI SDK, Ollama  
-**Backend / Infra:** Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, Redis, Ray, Docker  
-**Retrieval / Evaluation:** FAISS, BM25, pgvector, Chroma, OpenTelemetry, Prometheus, Grafana, Tempo  
-**Cloud / Frontend:** GCP Cloud Run, Cloud Storage, Cloud SQL, React, MUI
+- 🔭 Currently focused on Generative AI, agentic systems, LLM engineering, and AI infrastructure.
+- ⚙️ Built **11 AI pipelines**, reducing manual grading effort by ~70% and pipeline failures by ~94%.
+- 🤖 Exploring autonomous agents, advanced RAG architectures, LLM evaluation, and scalable AI systems.
 
 ---
 
-## Writing
+### 💼 Experience
 
-I write about building AI systems with evaluation, reliability, and production constraints in mind.
+| Role | Organization | Duration |
+|---|---|---|
+| SDE – AI/ML | 2Sigma School | Oct 2024 – Present |
+| Data Science Intern | 2Sigma School | Dec 2023 – Sep 2024 |
+| Academic Consultant | IIT Madras | Sep 2024 - Present |
 
-[Read my blogs on Hashnode →](https://hashnode.com/@nidhishk)
+---
+
+### 🛠️ Technical Skills
+
+**Programming & Tools:** Python, Java, JavaScript, SQL, FastAPI, Git, GitHub Actions, Jupyter Notebooks
+
+**AI/ML, GenAI & Agentic AI:** Machine Learning, Deep Learning, NLP, LLMs, Generative AI, RAG, Agentic AI, Multi-Agent Systems, Multimodal AI, Prompt Engineering, LLM Evaluation, Fine-Tuning, PEFT, QLoRA
+
+**AI Frameworks & Libraries:** LangChain, LangGraph, Hugging Face, Transformers, Tensorflow, Keras, Scikit-Learn, NumPy, Pandas, Pydantic, RAGAS, OpenAI SDK, Anthropic SDK, Google GenAI SDK, Ollama
+
+**Databases & Retrieval:** MySQL, PostgreSQL (including pgvector), SQLite, Neo4j, ChromaDB, Vector Databases
+
+**Cloud & Infrastructure:** Google Cloud Platform, Firebase, Docker, Kubernetes, Ray, REST APIs, Distributed Systems
+
+**DevOps & Observability:** OpenTelemetry, Prometheus, Grafana, Monitoring, Human-in-the-Loop Systems
 
 ---
 
-## Selected achievements
+### 🏆 Achievements
 
-- **GATE 2024 DA** — All India Rank **379**
-- **Winner** — AI-Agent Hackathon, IIT Madras
-- **Finalist** — Smart India Hackathon, ISRO Challenge
-- **Top 5 Finalist** — Dr. Reddy’s Digital Health Hackathon, among **1900+ teams**
+- 🥇 **IIT Madras Gold Medalist**
+- 🎯 **GATE 2024 – Data Science & AI:** All India Rank 379
+- 🏆 **Winner – AI-Agent Hackathon**, IIT Madras
+- 🚀 **Finalist – Smart India Hackathon**, ISRO Challenge
+- 🌟 **Top 5 Finalist – Dr. Reddy's Digital Health Hackathon**, among 1,900+ teams
 
----
 
 <div align="center">
-
-Pinned repos show my current flagship work: [**AutoPR**](https://github.com/nk-droid/autopr) and [**Modular RAG**](https://github.com/nk-droid/rag).
-
+  📫 Reach me at <a href="mailto:nidhishkr.work@gmail.com">nidhishkr.work@gmail.com</a> |
+  <a href="https://www.linkedin.com/in/nidhishkumar/">LinkedIn</a>
 </div>
