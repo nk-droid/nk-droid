@@ -4,7 +4,7 @@
 
 ### AI Systems Engineer | Generative AI, Agentic AI, LLM Engineering & AI Infrastructure
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nidhishk-181717?style=flat&logo=googlechrome)](https://nidhishk.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nidhishk-181717?style=flat&logo=googlechrome)](https://nidhishk.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nidhishkumar-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/nidhishkumar/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nidhishkr.work@gmail.com)
 
